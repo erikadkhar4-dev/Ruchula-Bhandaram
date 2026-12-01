@@ -37,14 +37,14 @@ nav.solid{background:rgba(20,26,22,.92);backdrop-filter:blur(10px);border-color:
 
 /* hero */
 .hero{position:relative;min-height:100svh;display:flex;align-items:flex-end;padding:0;overflow:hidden}
-.hero-bg{position:absolute;inset:0;background:url("../images/parotta.jpg") center/cover no-repeat;transform:scale(1.04)}
+.hero-bg{position:absolute;inset:0;background:url("the parotta.jpg") center/cover no-repeat;transform:scale(1.04)}
 .hero::after{content:"";position:absolute;inset:0;background:
   linear-gradient(180deg,rgba(20,26,22,.55) 0%,rgba(20,26,22,.35) 30%,rgba(20,26,22,.92) 82%,var(--bg) 100%),
   linear-gradient(90deg,rgba(20,26,22,.7),rgba(20,26,22,0) 70%)}
 .hero-in{position:relative;z-index:2;padding:140px 0 72px}
 .badge{display:inline-flex;align-items:center;gap:8px;border:1px solid rgba(134,171,94,.5);background:rgba(134,171,94,.14);color:#c6e0a6;padding:6px 14px;border-radius:999px;font-size:.78rem;font-weight:700;letter-spacing:.08em;text-transform:uppercase;margin-bottom:22px}
 .telugu{font-family:'Noto Sans Telugu',var(--sans);color:var(--turmeric);font-size:1.25rem;font-weight:500;margin-bottom:6px}
-.hero h1{font-size:clamp(3rem,9vw,6.4rem);max-width:12ch;margin-bottom:20px}
+.hero h1{fontsize:clamp(3rem,9vw,6.4rem);max-width:12ch;margin-bottom:20px}
 .hero p{max-width:46ch;font-size:1.15rem;color:#dcd5c2;margin-bottom:32px}
 .hero-actions{display:flex;flex-wrap:wrap;gap:14px}
 
