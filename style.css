@@ -37,7 +37,7 @@ nav.solid{background:rgba(20,26,22,.92);backdrop-filter:blur(10px);border-color:
 
 /* hero */
 .hero{position:relative;min-height:100svh;display:flex;align-items:flex-end;padding:0;overflow:hidden}
-.hero-bg{position:absolute;inset:0;background:url("the parotta.jpg") center/cover no-repeat;transform:scale(1.04)}
+.hero-bg{position:absolute;inset:0;background:url("parotta.jpg") center/cover no-repeat;transform:scale(1.04)}
 .hero::after{content:"";position:absolute;inset:0;background:
   linear-gradient(180deg,rgba(20,26,22,.55) 0%,rgba(20,26,22,.35) 30%,rgba(20,26,22,.92) 82%,var(--bg) 100%),
   linear-gradient(90deg,rgba(20,26,22,.7),rgba(20,26,22,0) 70%)}
